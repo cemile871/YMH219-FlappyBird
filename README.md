@@ -1,94 +1,68 @@
-##### \# YMH219 - Flappy Bird
+# 🐦 Flappy Bird
 
-##### 
+> YMH219 — Nesne Tabanlı Programlama Uygulama Ödevi
 
-##### \## Proje Açıklaması
+## 📖 Proje Açıklaması
 
-##### Nesne Tabanlı Programlama dersi kapsamında geliştirilen
+C# ve Windows Forms kullanılarak geliştirilen Flappy Bird benzeri bir masaüstü oyunudur. Oyunun amacı, hareketli engellere çarpmadan ilerlemek ve mümkün olduğunca yüksek skor elde etmektir.
 
-##### Flappy Bird benzeri bir masaüstü oyunudur.
+## 🛠️ Kullanılan Teknolojiler
 
-##### Oyunun amacı engellere çarpmadan ilerlemek ve skor kazanmaktır.
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| C# | Programlama dili |
+| .NET | Uygulama altyapısı |
+| Windows Forms | Kullanıcı arayüzü |
+| Timer | Oyun döngüsü ve hareket |
+| Visual Studio | Geliştirme ortamı |
+| Git / GitHub | Sürüm kontrolü |
 
-##### 
+## 🎮 Uygulamanın Özellikleri
 
-##### \## Kullanılan Teknolojiler
+- Klavye ile kuş kontrolü
+- Yer çekimi ve hareket sistemi
+- Hareketli boru engelleri
+- Çarpışma kontrolü
+- Otomatik skor hesaplama
+- Game Over ekranı
+- Yeniden başlatma özelliği
+- Nesne tabanlı sınıf yapısı
 
-##### \- C#
+## 🚀 Kurulum ve Çalıştırma
 
-##### \- .NET
+1. GitHub üzerinden projeyi indirin.
+2. `YMH219-FlappyBird.slnx` dosyasını Visual Studio ile açın.
+3. Gerekli .NET bileşenlerinin kurulu olduğundan emin olun.
+4. F5 tuşuna basarak uygulamayı çalıştırın.
 
-##### \- Windows Forms
+## 📸 Ekran Görüntüleri
 
-##### \- Visual Studio
+### Oyun Ekranı
 
-##### \- Git ve GitHub
+![Oyun Ekranı](screenshots/oyun.png)
 
-##### 
+### Game Over Ekranı
 
-##### \## Uygulamanın Özellikleri
+![Game Over](screenshots/game-over.png)
 
-##### \- Klavye ile kuş kontrolü
+## 📌 Bilinen Sınırlamalar ve Geliştirme Notları
 
-##### \- Yer çekimi ve hareket sistemi
+Uygulama Windows Forms tabanlıdır ve Windows ortamında çalışmak üzere geliştirilmiştir.
 
-##### \- Hareketli boru engelleri
+Gelecekte eklenebilecek özellikler:
 
-##### \- Çarpışma kontrolü
+- Ses efektleri
+- Farklı zorluk seviyeleri
+- En yüksek skorun kaydedilmesi
 
-##### \- Skor hesaplama
+## 👩‍💻 Öğrenci Bilgileri
 
-##### \- Game Over ekranı
+| Bilgi | Açıklama |
+|---|---|
+| Ad Soyad | CEMİLE AKAY |
+| Öğrenci No | 250541099 |
+| Ders | YMH219 - Nesne Tabanlı Programlama |
 
-##### \- Yeniden başlatma
+---
 
-##### \- Timer ile oyun döngüsü
-
-##### \- Nesne tabanlı sınıf yapısı
-
-##### 
-
-##### \## Kurulum ve Çalıştırma
-
-##### 1\. GitHub üzerinden projeyi indirin.
-
-##### 2\. YMH219-FlappyBird.slnx dosyasını Visual Studio ile açın.
-
-##### 3\. F5 tuşuna basarak projeyi çalıştırın.
-
-##### 
-
-##### \## Ekran Görüntüleri
-
-##### 
-
-##### \### Oyun Ekranı
-
-##### !\[Oyun Ekranı](screenshots/oyun.png)
-
-##### 
-
-##### \### Game Over Ekranı
-
-##### !\[Game Over](screenshots/game-over.png)
-
-##### 
-
-##### \## Bilinen Sınırlamalar ve Geliştirme Notları
-
-##### \- Uygulama Windows Forms tabanlıdır.
-
-##### \- İlerleyen sürümlerde ses efektleri, farklı zorluk
-
-##### &#x20; seviyeleri ve yüksek skor kaydetme özellikleri eklenebilir.
-
-##### 
-
-##### \## Öğrenci Bilgileri
-
-##### \- Ad Soyad: Cemile Akay
-
-##### \- Öğrenci No: 250541099
-
-##### \- Ders: YMH219 Nesne Tabanlı Programlama
-
+Nesne Tabanlı Programlama dersi kapsamında eğitim amacıyla geliştirilmiştir.
